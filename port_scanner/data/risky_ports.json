@@ -1,0 +1,226 @@
+[
+    {
+        "port": 21,
+        "service": "FTP",
+        "severity": "High",
+        "title": "FTP sends passwords in plain text",
+        "description": "Anyone watching the network can read the login details, and old FTP servers are often set up badly.",
+        "recommendation": "Use SFTP (file transfer over SSH) instead, or turn FTP off if you do not need it."
+    },
+    {
+        "port": 22,
+        "service": "SSH",
+        "severity": "Low",
+        "title": "Remote login (SSH) is reachable",
+        "description": "SSH is encrypted and generally safe, but attackers constantly try to guess passwords on it.",
+        "recommendation": "Log in with keys instead of passwords, turn off direct admin login, and allow only known addresses."
+    },
+    {
+        "port": 23,
+        "service": "Telnet",
+        "severity": "Critical",
+        "title": "Telnet gives remote access with no protection",
+        "description": "Telnet is an old tool that sends everything, including passwords, in plain text.",
+        "recommendation": "Turn Telnet off and use SSH instead."
+    },
+    {
+        "port": 25,
+        "service": "SMTP",
+        "severity": "Low",
+        "title": "Mail server is reachable",
+        "description": "Mail servers are abused to send spam if they are set up to pass on mail for anyone.",
+        "recommendation": "Make sure it does not relay mail for strangers, and require a login to send mail."
+    },
+    {
+        "port": 53,
+        "service": "DNS",
+        "severity": "Low",
+        "title": "DNS server is reachable",
+        "description": "A DNS server open to everyone can be abused in attacks on other computers and can leak details of your network.",
+        "recommendation": "Allow it only for your own network."
+    },
+    {
+        "port": 80,
+        "service": "HTTP",
+        "severity": "Low",
+        "title": "Website without encryption",
+        "description": "Anything sent to this website, including logins, can be read on the way.",
+        "recommendation": "Redirect visitors to HTTPS (port 443) and use a valid certificate."
+    },
+    {
+        "port": 110,
+        "service": "POP3",
+        "severity": "Medium",
+        "title": "Email login without encryption",
+        "description": "Passwords and emails are sent in plain text.",
+        "recommendation": "Use the encrypted version (POP3S, port 995) or turn this off."
+    },
+    {
+        "port": 111,
+        "service": "RPC",
+        "severity": "High",
+        "title": "Service list is exposed",
+        "description": "This service tells outsiders which other services run on the computer, and it has been used in many attacks.",
+        "recommendation": "Block it at the firewall and turn it off if you do not use network file sharing."
+    },
+    {
+        "port": 135,
+        "service": "MS RPC",
+        "severity": "High",
+        "title": "Windows internal service is reachable",
+        "description": "Windows uses this for programs to talk to each other. It has been used in many attacks and should not be reachable from other networks.",
+        "recommendation": "Block this port at the firewall for everything except trusted computers."
+    },
+    {
+        "port": 139,
+        "service": "NetBIOS",
+        "severity": "High",
+        "title": "Old Windows file sharing is reachable",
+        "description": "It can reveal computer names, users and shared folders, and has been used in attacks.",
+        "recommendation": "Turn off NetBIOS if you do not need it and block the port at the firewall."
+    },
+    {
+        "port": 143,
+        "service": "IMAP",
+        "severity": "Medium",
+        "title": "Email login without encryption",
+        "description": "Passwords and emails are sent in plain text.",
+        "recommendation": "Use the encrypted version (IMAPS, port 993) or turn this off."
+    },
+    {
+        "port": 389,
+        "service": "LDAP",
+        "severity": "Medium",
+        "title": "User directory without encryption",
+        "description": "This service holds user and computer details and sends them without encryption on this port.",
+        "recommendation": "Use the encrypted version (LDAPS, port 636) and allow only trusted computers."
+    },
+    {
+        "port": 445,
+        "service": "SMB",
+        "severity": "High",
+        "title": "Windows file sharing is reachable",
+        "description": "This has been used by serious attacks, including ransomware worms such as WannaCry. It should never be reachable from the internet.",
+        "recommendation": "Block it at the firewall, turn off old SMB versions, and keep Windows updated."
+    },
+    {
+        "port": 623,
+        "service": "IPMI / Intel AMT",
+        "severity": "High",
+        "title": "Remote management service is reachable",
+        "description": "This service can control a computer remotely, even when it is frozen or switched off, and has had serious security flaws.",
+        "recommendation": "Turn it off if you do not use it, or allow only trusted management computers."
+    },
+    {
+        "port": 631,
+        "service": "IPP (printing)",
+        "severity": "Low",
+        "title": "Printer sharing is reachable",
+        "description": "It can reveal printer details and has had security flaws in the past.",
+        "recommendation": "Turn off printer sharing if you do not need it."
+    },
+    {
+        "port": 1433,
+        "service": "MS SQL Server",
+        "severity": "High",
+        "title": "Database is reachable over the network",
+        "description": "Databases hold valuable data and are a favourite target. They should only be reachable by the programs that need them.",
+        "recommendation": "Block this port at the firewall except for trusted servers, and use strong passwords."
+    },
+    {
+        "port": 1521,
+        "service": "Oracle DB",
+        "severity": "High",
+        "title": "Database is reachable over the network",
+        "description": "Databases hold valuable data and are a favourite target. They should only be reachable by the programs that need them.",
+        "recommendation": "Block this port at the firewall except for trusted servers, and use strong passwords."
+    },
+    {
+        "port": 2049,
+        "service": "NFS",
+        "severity": "High",
+        "title": "File sharing that is often too open",
+        "description": "Shared folders can be used by other computers if they are not tightly restricted.",
+        "recommendation": "Share only with specific trusted computers, or turn NFS off."
+    },
+    {
+        "port": 3306,
+        "service": "MySQL",
+        "severity": "High",
+        "title": "Database is reachable over the network",
+        "description": "Databases hold valuable data and are a favourite target. They should only be reachable by the programs that need them.",
+        "recommendation": "Block this port at the firewall except for trusted servers, and use strong passwords."
+    },
+    {
+        "port": 3389,
+        "service": "RDP",
+        "severity": "High",
+        "title": "Remote Desktop is reachable",
+        "description": "Remote Desktop is one of the most common ways attackers break in, through password guessing and unpatched flaws.",
+        "recommendation": "Do not expose it directly. Use a VPN, require strong passwords and two-step login, and keep Windows updated."
+    },
+    {
+        "port": 5432,
+        "service": "PostgreSQL",
+        "severity": "High",
+        "title": "Database is reachable over the network",
+        "description": "Databases hold valuable data and are a favourite target. They should only be reachable by the programs that need them.",
+        "recommendation": "Block this port at the firewall except for trusted servers, and use strong passwords."
+    },
+    {
+        "port": 5900,
+        "service": "VNC",
+        "severity": "High",
+        "title": "Remote screen control is reachable",
+        "description": "VNC often has weak or no passwords and does not protect the connection well.",
+        "recommendation": "Do not expose it. Use a VPN or SSH tunnel and set a strong password."
+    },
+    {
+        "port": 5985,
+        "service": "WinRM",
+        "severity": "Medium",
+        "title": "Windows remote management is reachable",
+        "description": "It lets administrators run commands remotely, which is dangerous in the wrong hands.",
+        "recommendation": "Allow only trusted management computers and use the encrypted version (port 5986)."
+    },
+    {
+        "port": 6379,
+        "service": "Redis",
+        "severity": "Critical",
+        "title": "Database that often has no password",
+        "description": "Redis is often installed without a password, so anyone who reaches it can read or change the data, and sometimes take over the computer.",
+        "recommendation": "Never expose it. Allow local access only and set a strong password."
+    },
+    {
+        "port": 8080,
+        "service": "HTTP (alternate)",
+        "severity": "Low",
+        "title": "Alternative web port, often a test or admin page",
+        "description": "Pages on this port are often test or management pages, and are usually not encrypted.",
+        "recommendation": "Check what is hosted here, restrict it if it is an admin page, and use HTTPS."
+    },
+    {
+        "port": 9200,
+        "service": "Elasticsearch",
+        "severity": "High",
+        "title": "Search database that is often left open",
+        "description": "Many installations have no login, so anyone can read or delete the data.",
+        "recommendation": "Allow only trusted servers and turn on login."
+    },
+    {
+        "port": 11211,
+        "service": "Memcached",
+        "severity": "High",
+        "title": "Cache service with no login",
+        "description": "Memcached has no login by default, and exposed servers have been abused in attacks.",
+        "recommendation": "Block it at the firewall and allow local access only."
+    },
+    {
+        "port": 27017,
+        "service": "MongoDB",
+        "severity": "High",
+        "title": "Database that is often left open",
+        "description": "Many installations have no login, so anyone can read or delete the data.",
+        "recommendation": "Allow only trusted servers and turn on login."
+    }
+]

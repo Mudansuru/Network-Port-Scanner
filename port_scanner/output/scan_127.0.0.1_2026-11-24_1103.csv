@@ -1,0 +1,7 @@
+﻿Port,Service,Software / version,Risk,Number of findings,Findings
+135,MS RPC,,High,1,[High] Windows internal service is reachable
+445,SMB,,High,1,[High] Windows file sharing is reachable
+623,IPMI / Intel AMT,Intel(R) Active Management Technology 16.1.42.2872,High,1,[High] Remote management service is reachable
+1521,Oracle DB,,High,1,[High] Database is reachable over the network
+8443,HTTPS (alternate),,Medium,2,[Medium] TLS certificate has expired; [Low] Self-signed TLS certificate
+27017,MongoDB,,High,1,[High] Database that is often left open

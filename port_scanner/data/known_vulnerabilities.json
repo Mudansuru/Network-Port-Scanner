@@ -1,0 +1,237 @@
+[
+    {
+        "id": "CVE-2011-2523",
+        "software": "vsFTPd",
+        "affected": [
+            {
+                "from": "2.3.4",
+                "through": "2.3.4"
+            }
+        ],
+        "severity": "Critical",
+        "title": "Backdoor in some copies of vsFTPd 2.3.4",
+        "description": "A few copies of vsFTPd 2.3.4, downloaded between 30 June and 3 July 2011, contain a hidden backdoor that gives attackers a remote command shell. You cannot tell from the version number alone whether a copy is affected.",
+        "recommendation": "Replace it with a current vsFTPd from your system's package source, or use SFTP instead of FTP."
+    },
+    {
+        "id": "CVE-2010-4221",
+        "software": "ProFTPD",
+        "affected": [
+            {
+                "from": "1.3.2",
+                "before": "1.3.3c"
+            }
+        ],
+        "severity": "Critical",
+        "title": "Remote code execution in ProFTPD before 1.3.3c",
+        "description": "A flaw in how ProFTPD handles special Telnet characters lets attackers run their own code on the server without logging in.",
+        "recommendation": "Update ProFTPD to 1.3.3c or newer (preferably the latest version)."
+    },
+    {
+        "id": "CVE-2015-3306",
+        "software": "ProFTPD",
+        "affected": [
+            {
+                "from": "1.3.5",
+                "through": "1.3.5"
+            }
+        ],
+        "severity": "Critical",
+        "title": "Anyone can copy files on ProFTPD 1.3.5 (mod_copy)",
+        "description": "If the mod_copy feature is switched on, attackers can read and write files on the server without logging in, which can lead to a full takeover.",
+        "recommendation": "Update to ProFTPD 1.3.5a or newer, or turn off mod_copy."
+    },
+    {
+        "id": "CVE-2018-15473",
+        "software": "OpenSSH",
+        "affected": [
+            {
+                "before": "7.8"
+            }
+        ],
+        "severity": "Medium",
+        "title": "OpenSSH can reveal which usernames exist",
+        "description": "Attackers can find out which user names exist on the server, which helps them guess passwords.",
+        "recommendation": "Update OpenSSH to 7.8 or newer."
+    },
+    {
+        "id": "CVE-2023-48795",
+        "software": "OpenSSH",
+        "affected": [
+            {
+                "before": "9.6"
+            }
+        ],
+        "severity": "Medium",
+        "title": "OpenSSH 'Terrapin' weakness",
+        "description": "An attacker who can intercept the connection may be able to weaken the security protections of an SSH session.",
+        "recommendation": "Update OpenSSH to 9.6 or newer."
+    },
+    {
+        "id": "CVE-2024-6387",
+        "software": "OpenSSH",
+        "affected": [
+            {
+                "from": "8.5p1",
+                "before": "9.8p1"
+            }
+        ],
+        "severity": "High",
+        "title": "OpenSSH 'regreSSHion' remote code execution (Linux)",
+        "description": "A timing flaw in the OpenSSH server could let an attacker run code as administrator without logging in. It affects Linux systems using the standard C library, and is hard to exploit.",
+        "recommendation": "Update OpenSSH to 9.8p1 or newer, or install your Linux vendor's patch."
+    },
+    {
+        "id": "CVE-2021-41773",
+        "software": "Apache",
+        "affected": [
+            {
+                "from": "2.4.49",
+                "through": "2.4.49"
+            }
+        ],
+        "severity": "High",
+        "title": "Apache 2.4.49 can expose files outside the website folder",
+        "description": "A mistake in this version lets attackers read files outside the website folder when the server is set up permissively, and in some setups run commands. It has been used in real attacks.",
+        "recommendation": "Update Apache to 2.4.51 or newer."
+    },
+    {
+        "id": "CVE-2021-42013",
+        "software": "Apache",
+        "affected": [
+            {
+                "from": "2.4.49",
+                "through": "2.4.50"
+            }
+        ],
+        "severity": "Critical",
+        "title": "Apache 2.4.49 and 2.4.50 file access and command execution",
+        "description": "The first fix for the 2.4.49 flaw was incomplete. Attackers can reach files outside the website folder and, if CGI is switched on, run commands. It has been used in real attacks.",
+        "recommendation": "Update Apache to 2.4.51 or newer."
+    },
+    {
+        "id": "CVE-2011-3192",
+        "software": "Apache",
+        "affected": [
+            {
+                "from": "1.3.0",
+                "before": "1.4.0"
+            },
+            {
+                "from": "2.0.0",
+                "through": "2.0.64"
+            },
+            {
+                "from": "2.2.0",
+                "through": "2.2.19"
+            }
+        ],
+        "severity": "High",
+        "title": "Old Apache can be knocked offline by one request",
+        "description": "A specially crafted request makes these old Apache versions use huge amounts of memory and processing power, which can take the website offline. It was used in real attacks in 2011.",
+        "recommendation": "Move to a current, supported Apache version. These versions are very old."
+    },
+    {
+        "id": "CVE-2017-7269",
+        "software": "Microsoft-IIS",
+        "affected": [
+            {
+                "from": "6.0",
+                "through": "6.0"
+            }
+        ],
+        "severity": "Critical",
+        "title": "IIS 6.0 WebDAV remote code execution",
+        "description": "A flaw in the WebDAV feature of IIS 6.0 (Windows Server 2003) lets attackers run their own code. It has been used in real attacks, and Windows Server 2003 no longer receives updates.",
+        "recommendation": "Move to a supported version of Windows and IIS. Until then, turn off WebDAV."
+    },
+    {
+        "id": "CVE-2019-10149",
+        "software": "Exim",
+        "affected": [
+            {
+                "from": "4.87",
+                "through": "4.91"
+            }
+        ],
+        "severity": "Critical",
+        "title": "Remote command execution in Exim 4.87 to 4.91",
+        "description": "Attackers can run commands on the mail server, often as administrator, by sending a specially crafted recipient address. It has been used in real attacks.",
+        "recommendation": "Update Exim to 4.92.3 or newer."
+    },
+    {
+        "id": "CVE-2019-15846",
+        "software": "Exim",
+        "affected": [
+            {
+                "before": "4.92.2"
+            }
+        ],
+        "severity": "Critical",
+        "title": "Exim before 4.92.2 can be taken over through encrypted connections",
+        "description": "If the mail server accepts encrypted connections, a crafted connection can let attackers run code as administrator.",
+        "recommendation": "Update Exim to 4.92.3 or newer."
+    },
+    {
+        "id": "CVE-2012-2122",
+        "software": "MySQL",
+        "affected": [
+            {
+                "from": "5.1.0",
+                "before": "5.1.63"
+            },
+            {
+                "from": "5.5.0",
+                "before": "5.5.24"
+            },
+            {
+                "from": "5.6.0",
+                "before": "5.6.6"
+            }
+        ],
+        "severity": "Medium",
+        "title": "MySQL password check can be bypassed",
+        "description": "On some systems an attacker can log in with a wrong password just by trying repeatedly (roughly 1 attempt in 256 succeeds). It only affects certain builds of MySQL.",
+        "recommendation": "Update MySQL to 5.1.63, 5.5.24, 5.6.6 or newer."
+    },
+    {
+        "id": "CVE-2012-2122",
+        "software": "MariaDB",
+        "affected": [
+            {
+                "from": "5.1.0",
+                "before": "5.1.62"
+            },
+            {
+                "from": "5.2.0",
+                "before": "5.2.12"
+            },
+            {
+                "from": "5.3.0",
+                "before": "5.3.6"
+            },
+            {
+                "from": "5.5.0",
+                "before": "5.5.23"
+            }
+        ],
+        "severity": "Medium",
+        "title": "MariaDB password check can be bypassed",
+        "description": "On some systems an attacker can log in with a wrong password just by trying repeatedly (roughly 1 attempt in 256 succeeds). It only affects certain builds of MariaDB.",
+        "recommendation": "Update MariaDB to 5.1.62, 5.2.12, 5.3.6, 5.5.23 or newer."
+    },
+    {
+        "id": "CVE-2013-2028",
+        "software": "nginx",
+        "affected": [
+            {
+                "from": "1.3.9",
+                "through": "1.4.0"
+            }
+        ],
+        "severity": "High",
+        "title": "nginx 1.3.9 to 1.4.0 can be crashed or taken over",
+        "description": "A specially crafted web request can crash the server and may let attackers run their own code.",
+        "recommendation": "Update nginx to 1.4.1 or newer (a current version is better)."
+    }
+]
